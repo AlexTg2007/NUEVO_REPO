@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Practica 3_ Lista de Compras</string>
+    <string name="item_image">Imagen del artículo</string>
+    <string name="delete">Eliminar</string>
+    <string name="quantity_format">Cantidad: %1$d</string>
+    <string name="hint_name">Nombre del artículo</string>
+    <string name="hint_quantity">Cantidad</string>
+    <string name="add">Añadir</string>
+    <string name="error_empty">Introduce un nombre y una cantidad válidos</string>
+    <string-array name="products">
+        <item>Fruta</item>
+        <item>Pan</item>
+        <item>Leche</item>
+        <item>Carne</item>
+    </string-array>
+</resources>
