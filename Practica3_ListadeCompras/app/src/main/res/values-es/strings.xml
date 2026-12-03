@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Practice 3 Shopping List</string>
+    <string name="app_name">Practica 3 Lista de Compra</string>
     <string name="item_image">Imagen del artículo</string>
     <string name="delete">Eliminar</string>
     <string name="quantity_format">Cantidad: %1$d</string>

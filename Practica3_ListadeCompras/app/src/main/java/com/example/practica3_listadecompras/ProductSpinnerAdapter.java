@@ -4,10 +4,12 @@ import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.BaseAdapter;
 import android.widget.ImageView;
+import android.widget.SpinnerAdapter;
 import android.widget.TextView;
 
-public class ProductSpinnerAdapter {
+public class ProductSpinnerAdapter extends BaseAdapter implements SpinnerAdapter {
     private final Context contexto;
     private final String[] nombres;
     private final int[] iconos;
